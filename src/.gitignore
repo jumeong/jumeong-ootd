@@ -1,0 +1,10 @@
+.cache/
+.venv/
+__pycache__/
+results/
+.env
+.env.*
+!.env.example
+cookies.txt
+*-cookies.txt
+*review-backup.json

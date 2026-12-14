@@ -1,0 +1,7 @@
+av>=14,<19
+beautifulsoup4>=4.12,<5
+opencv-python>=4.10,<5
+onnxruntime>=1.20,<2
+yt-dlp[default]
+numpy>=1.26,<3
+Pillow>=10,<13
