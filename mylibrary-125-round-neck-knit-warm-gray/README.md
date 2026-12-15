@@ -22,6 +22,10 @@
 
 [![사진 102](0102.jpg)](0102.jpg)
 
+[![사진 103](0103.png)](0103.png)
+
+[![사진 105](0105.png)](0105.png)
+
 ## 출처
 
 1. 0002.png · [@mylibrary_seoul · 4:04](https://www.youtube.com/watch?v=HlFwUSzd7lI&t=244s)
@@ -35,3 +39,5 @@
 9. 11-04.png · [@mylibrary_seoul · 15:50.908](https://www.youtube.com/watch?v=Qc7j4Eh7uF8&t=950s)
 10. 17-05.png · [@mylibrary_seoul · 10:17.700](https://www.youtube.com/watch?v=HM1A2pYcbZA&t=617s)
 11. 0102.jpg · 사용자 제공 · 인스타그램 스토리 · 8월 21일 · 25Fall
+12. 0103.png · [@mylibrary_seoul · 11:46](https://www.youtube.com/watch?v=J1RzXPz0nbs&t=706s)
+13. 0105.png · [@mylibrary_seoul · 11:47](https://www.youtube.com/watch?v=m1Vh146Mk6M&t=707s)
