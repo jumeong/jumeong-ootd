@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, "Malgun Gothic", sans-serif;
+  color: #222522;
+  background: #f6f5f2;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+header {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  background: #f6f5f2;
+  border-bottom: 1px solid #deded7;
+}
+
+.toolbar, main { width: min(100% - 24px, 820px); margin-inline: auto; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-block: 10px; }
+h1 { font-size: 20px; margin: 0; }
+label { font-size: 14px; margin-left: auto; }
+select {
+  min-height: 44px;
+  min-width: 0;
+  flex: 1 1 100%;
+  padding: 8px;
+  border: 1px solid #c5c8bd;
+  border-radius: 8px;
+  background: white;
+  color: inherit;
+  font: inherit;
+}
+@media (min-width: 600px) {
+  select { flex: 0 1 58%; }
+}
+main { padding-block: 18px 32px; }
+.product-title { margin: 0 0 14px; font-size: clamp(20px, 5vw, 30px); }
+.photos { display: grid; gap: 12px; }
+.photo { display: block; background: #ecebe6; }
+.photo img { display: block; width: 100%; height: auto; }
+main section { margin-top: 30px; }
+main li { margin-bottom: 8px; overflow-wrap: anywhere; }
+a { color: #225449; }
+:focus-visible { outline: 3px solid #225449; outline-offset: 3px; }
