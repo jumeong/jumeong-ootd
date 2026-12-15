@@ -16,8 +16,6 @@
 
 [![사진 39](0039.png)](0039.png)
 
-[![사진 41-1](41-1.png)](41-1.png)
-
 [![사진 44](0044.png)](0044.png)
 
 [![사진 49](0049.png)](0049.png)
@@ -32,6 +30,5 @@
 6. 0036.png · [@mylibrary_ · 0:13.222](https://www.youtube.com/watch?v=g_O6Xzb6JT4&t=13s)
 7. 37-2.png · [@mylibrary_ · 0:16.892](https://www.youtube.com/watch?v=g_O6Xzb6JT4&t=16s)
 8. 0039.png · [@mylibrary_ · 0:17.434](https://www.youtube.com/watch?v=7BLbSdsiYII&t=17s)
-9. 41-1.png · [@mylibrary_ · 0:31.907](https://www.youtube.com/watch?v=ZzILreGrBfw&t=31s) · 색상·원단 버전 미확인
-10. 0044.png · [@mylibrary_seoul · 3:15.404](https://www.youtube.com/watch?v=CfDTWbW4pzs&t=195s) · 10s Tan Beige
-11. 0049.png · [@mylibrary_seoul · 3:41.805](https://www.youtube.com/watch?v=CfDTWbW4pzs&t=221s) · 10s Tan Beige
+9. 0044.png · [@mylibrary_seoul · 3:15.404](https://www.youtube.com/watch?v=CfDTWbW4pzs&t=195s) · 10s Tan Beige
+10. 0049.png · [@mylibrary_seoul · 3:41.805](https://www.youtube.com/watch?v=CfDTWbW4pzs&t=221s) · 10s Tan Beige
