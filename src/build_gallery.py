@@ -6,6 +6,8 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
+from PIL import Image, ImageOps
+
 
 IMAGE = re.compile(r"^\[!\[([^\]]*)\]\(([^)]+)\)\]\(([^)]+)\)$", re.MULTILINE)
 CREDIT_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^\s)]+)\)")
@@ -21,6 +23,29 @@ def render_credit(line):
         start = link.end()
     parts.append(escape(line[start:]))
     return "".join(parts)
+
+
+def build_preview(source, destination, url):
+    previews = []
+    with Image.open(source) as original:
+        image = ImageOps.exif_transpose(original)
+        image = image.convert("RGBA" if image.has_transparency_data else "RGB")
+        for edge in (960, 1600):
+            preview = image.copy()
+            preview.thumbnail((edge, edge), Image.Resampling.LANCZOS)
+            if previews and preview.size == previews[-1][2]:
+                break
+            suffix = f".{edge}.webp"
+            target = destination.with_name(destination.name + suffix)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            preview.save(target, "WEBP", quality=82, method=4)
+            previews.append((url + suffix, preview.width, preview.size))
+    fallback, _, (width, height) = previews[0]
+    srcset = ", ".join(f"{path} {pixels}w" for path, pixels, _ in previews)
+    return (
+        f'src="{fallback}" srcset="{srcset}" width="{width}" height="{height}" '
+        'sizes="(max-width: 844px) calc(100vw - 24px), 820px"'
+    )
 
 
 def build(root, output):
@@ -47,15 +72,19 @@ def build(root, output):
                     ".png", ".jpg", ".jpeg", ".webp", ".avif"
                 }:
                     raise ValueError(f"{readme}: invalid image {filename}")
-                target = output / "media" / relative
-                target.parent.mkdir(parents=True, exist_ok=True)
-                if not target.exists():
-                    shutil.copyfile(root / relative, target)
+            destination = output / "media" / folder / original
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(root / folder / original, destination)
+            attributes = build_preview(
+                root / folder / preview,
+                output / "previews" / folder / preview,
+                f"./previews/{product_id}/{quote(preview)}",
+            )
             prefix = f"./media/{product_id}/"
             loading = ' loading="lazy"' if index else ""
             images.append(
                 f'<a class="photo" href="{prefix}{quote(original)}">'
-                f'<img src="{prefix}{quote(preview)}" alt="{escape(alt)}"{loading} decoding="async"></a>'
+                f'<img {attributes} alt="{escape(alt)}"{loading} decoding="async"></a>'
             )
         credits = re.findall(r"^\d+\. (.+)$", content.partition("\n## \ucd9c\ucc98")[2], re.MULTILINE)
         sources = "".join(f"<li>{render_credit(credit)}</li>" for credit in credits)
