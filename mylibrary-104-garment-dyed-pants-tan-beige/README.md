@@ -32,6 +32,8 @@
 
 [![사진 83-1](83-1.png)](83-1.png)
 
+[![9월 1일 인스타그램 스토리](story-09-01.jpg)](story-09-01.jpg)
+
 ## 출처
 
 1. 0006.png · [@mylibrary_ · 18:48.002](https://www.youtube.com/watch?v=qaTCyUZiL1Y&t=1128s)
@@ -50,3 +52,4 @@
 14. 0082.png · [@mylibrary_ · 6:03.613](https://www.youtube.com/watch?v=BlLRV_LaV2w&t=363s)
 15. 0083.png · [@mylibrary_ · 7:59.688](https://www.youtube.com/watch?v=3V2qGH4laJI&t=479s)
 16. 83-1.png · [@mylibrary_ · 8:14.619](https://www.youtube.com/watch?v=3V2qGH4laJI&t=494s)
+17. story-09-01.jpg · 사용자 제공 · 인스타그램 스토리 · 9월 1일 · 25FallWinter
