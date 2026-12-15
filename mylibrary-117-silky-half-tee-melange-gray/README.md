@@ -24,6 +24,8 @@
 
 [![사진 93](0093.png)](0093.png)
 
+[![사진 34](0034.png)](0034.png)
+
 ## 출처
 
 1. 0004 · [@mylibrary_seoul · Finally Fall: Styling Tips for Right Now and a '26 FW Preview · 02:00.500](https://www.youtube.com/watch?v=i0pNYg_orkY&t=120s)
@@ -38,3 +40,4 @@
 10. 0076 · [Instagram @ss.myway · 00:12.387](https://www.instagram.com/reel/DeJuVN5yA9h/)
 11. 0086 · [@mylibrary_ · 요즘엔 담백한 코디가 최고다 · 00:20.812](https://www.youtube.com/watch?v=o2OJcQDMQKw&t=20s)
 12. 0093 · [@mylibrary_ · 아직 여름, 반팔 레이어드 가이드 · 00:09.092](https://www.youtube.com/watch?v=6dLv4Vy64j0&t=9s)
+13. 0034 · [@mylibrary_ · 00:25.234 · 115 Soft Half Tee – Melange Gray (유사 착장)](https://www.youtube.com/watch?v=knCR4ZA47e0&t=25s)
