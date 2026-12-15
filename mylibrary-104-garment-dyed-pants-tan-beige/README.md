@@ -34,6 +34,12 @@
 
 [![9월 1일 인스타그램 스토리](story-09-01.jpg)](story-09-01.jpg)
 
+[![사진 0008](0008.png)](0008.png)
+
+[![사진 0322](0322.png)](0322.png)
+
+[![사진 0391](0391.png)](0391.png)
+
 ## 출처
 
 1. 0006.png · [@mylibrary_ · 18:48.002](https://www.youtube.com/watch?v=qaTCyUZiL1Y&t=1128s)
@@ -53,3 +59,6 @@
 15. 0083.png · [@mylibrary_ · 7:59.688](https://www.youtube.com/watch?v=3V2qGH4laJI&t=479s)
 16. 83-1.png · [@mylibrary_ · 8:14.619](https://www.youtube.com/watch?v=3V2qGH4laJI&t=494s)
 17. story-09-01.jpg · 사용자 제공 · 인스타그램 스토리 · 9월 1일 · 25FallWinter
+18. 0008.png · [@mylibrary_seoul · 13:48.036](https://www.youtube.com/watch?v=bMcdIpYwOdA&t=828s) · 바지 색상 미표기
+19. 0322.png · 사용자 제공 · 인스타그램 게시물과 바지 색상 미확인
+20. 0391.png · [@mylibrary_seoul · 13:30.143](https://www.youtube.com/watch?v=ywykO_zYYr4&t=810s) · 7S Tan Beige
