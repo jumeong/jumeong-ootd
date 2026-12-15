@@ -20,6 +20,18 @@
 
 [![사진 49](0049.png)](0049.png)
 
+[![사진 77](0077.jpg)](0077.jpg)
+
+[![사진 78](0078.png)](0078.png)
+
+[![사진 80](0080.jpg)](0080.jpg)
+
+[![사진 82](0082.png)](0082.png)
+
+[![사진 83](0083.png)](0083.png)
+
+[![사진 83-1](83-1.png)](83-1.png)
+
 ## 출처
 
 1. 0006.png · [@mylibrary_ · 18:48.002](https://www.youtube.com/watch?v=qaTCyUZiL1Y&t=1128s)
@@ -32,3 +44,9 @@
 8. 0039.png · [@mylibrary_ · 0:17.434](https://www.youtube.com/watch?v=7BLbSdsiYII&t=17s)
 9. 0044.png · [@mylibrary_seoul · 3:15.404](https://www.youtube.com/watch?v=CfDTWbW4pzs&t=195s) · 10s Tan Beige
 10. 0049.png · [@mylibrary_seoul · 3:41.805](https://www.youtube.com/watch?v=CfDTWbW4pzs&t=221s) · 10s Tan Beige
+11. 0077.jpg · 사용자 제보 · 사진 1
+12. 0078.png · [@mylibrary_ · 14:21.486](https://www.youtube.com/watch?v=FnLSiLIPKuE&t=861s)
+13. 0080.jpg · 사용자 제보 · 사진 4
+14. 0082.png · [@mylibrary_ · 6:03.613](https://www.youtube.com/watch?v=BlLRV_LaV2w&t=363s)
+15. 0083.png · [@mylibrary_ · 7:59.688](https://www.youtube.com/watch?v=3V2qGH4laJI&t=479s)
+16. 83-1.png · [@mylibrary_ · 8:14.619](https://www.youtube.com/watch?v=3V2qGH4laJI&t=494s)
