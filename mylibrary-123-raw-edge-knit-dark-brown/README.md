@@ -23,5 +23,5 @@
 
 ## 메모
 
-- 0013 · 같이 매치한 바지: [134 Vintage Brushed Chino Pants · Warm Gray](https://mylibrary.kr/product/134-vintage-brushed-chino-pants-warm-gray/498/category/25/display/1/)
-- 0295 · 같이 매치한 바지: [120 Garment Dyed Corduroy Pants · Olive](https://mylibrary.kr/product/120-garment-dyed-corduroy-pants-olive/497/category/25/display/1/)
+- 0013 · 같이 매치한 바지: 마이라이브러리 134 Vintage Brushed Chino Pants · Warm Gray (품번 134)
+- 0295 · 같이 매치한 바지: 마이라이브러리 120 Garment Dyed Corduroy Pants · Olive (품번 120)
