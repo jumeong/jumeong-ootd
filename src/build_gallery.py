@@ -94,18 +94,13 @@ def build(root, output):
                 f'<a class="photo" href="{prefix}{quote(original)}?v={original_version}">'
                 f'<img {attributes} alt="{escape(alt)}"{loading} decoding="async"></a>'
             )
-        credits_section = content.partition("\n## \ucd9c\ucc98")[2].split("\n## ")[0]
-        credits = re.findall(r"^\d+\. (.+)$", credits_section, re.MULTILINE)
+        credits = re.findall(r"^\d+\. (.+)$", content.partition("\n## \ucd9c\ucc98")[2], re.MULTILINE)
         sources = "".join(f"<li>{render_credit(credit)}</li>" for credit in credits)
         sources = f"<section><h2>\ucd9c\ucc98</h2><ol>{sources}</ol></section>" if sources else ""
-        notes_section = content.partition("\n## \uba54\ubaa8")[2].split("\n## ")[0]
-        note_lines = re.findall(r"^(?:- |\d+\. )(.+)$", notes_section, re.MULTILINE)
-        notes = "".join(f"<li>{render_credit(note)}</li>" for note in note_lines)
-        notes = f"<section><h2>\uba54\ubaa8</h2><ul>{notes}</ul></section>" if notes else ""
         products.append(
             f'<template id="product-{escape(product_id)}">'
             f'<h2 class="product-title">{escape(title)}</h2>'
-            f'<div class="photos">{"".join(images)}</div>{sources}{notes}</template>'
+            f'<div class="photos">{"".join(images)}</div>{sources}</template>'
         )
     if not products:
         raise ValueError("No outfit galleries found")
