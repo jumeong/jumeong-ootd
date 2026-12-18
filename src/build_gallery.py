@@ -1,4 +1,5 @@
 import argparse
+import hashlib
 import re
 import shutil
 import subprocess
@@ -25,7 +26,11 @@ def render_credit(line):
     return "".join(parts)
 
 
-def build_preview(source, destination, url):
+def file_hash(path):
+    return hashlib.sha1(path.read_bytes()).hexdigest()[:8]
+
+
+def build_preview(source, destination, url, version):
     previews = []
     with Image.open(source) as original:
         image = ImageOps.exif_transpose(original)
@@ -39,7 +44,7 @@ def build_preview(source, destination, url):
             target = destination.with_name(destination.name + suffix)
             target.parent.mkdir(parents=True, exist_ok=True)
             preview.save(target, "WEBP", quality=82, method=4)
-            previews.append((url + suffix, preview.width, preview.size))
+            previews.append((f"{url}{suffix}?v={version}", preview.width, preview.size))
     fallback, _, (width, height) = previews[0]
     srcset = ", ".join(f"{path} {pixels}w" for path, pixels, _ in previews)
     return (
@@ -75,15 +80,18 @@ def build(root, output):
             destination = output / "media" / folder / original
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(root / folder / original, destination)
+            preview_version = file_hash(root / folder / preview)
+            original_version = file_hash(root / folder / original)
             attributes = build_preview(
                 root / folder / preview,
                 output / "previews" / folder / preview,
                 f"./previews/{product_id}/{quote(preview)}",
+                preview_version,
             )
             prefix = f"./media/{product_id}/"
             loading = ' loading="lazy"' if index else ""
             images.append(
-                f'<a class="photo" href="{prefix}{quote(original)}">'
+                f'<a class="photo" href="{prefix}{quote(original)}?v={original_version}">'
                 f'<img {attributes} alt="{escape(alt)}"{loading} decoding="async"></a>'
             )
         credits_section = content.partition("\n## \ucd9c\ucc98")[2].split("\n## ")[0]
