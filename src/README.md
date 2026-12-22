@@ -62,6 +62,20 @@ python -X utf8 find_outfit.py 'https://mylibrary.kr/product/314-halo-raccoon-car
 python -X utf8 find_outfit.py --help
 ```
 
+## 모바일 검수 후보 누락 검사
+
+유튜브 검색은 `review-audit/` 아래에 영상 목록과 장수 제한 전의 프레임별 점수를 저장합니다. 상품별 인스타그램 조사에서 만든 `scope.json`과 `vision.json`도 같은 검사기에 넣을 수 있습니다. 인스타 정지 사진은 `ig_images`의 `게시물ID/슬라이드번호` 키와 `ig-photos.scores`를 맞춥니다. 실제로 읽어 비교한 모든 사진 키를 `ig-photos.compared_keys`에 저장합니다. 영상의 `frame_scores`에는 전체 표본의 시점별 최고 점수를 저장합니다.
+
+```sh
+python -X utf8 src/review_gate.py results/상품/audit results/상품/mobile/dist/catalog.json \
+  --registry results/상품/review-sources.json --threshold 0.60 \
+  --decisions results/상품/audit/decisions.json --output results/상품/audit/reconciliation.json
+```
+
+검사 보고서의 `pending`은 페이지와 대조가 필요한 후보입니다. 사진의 게시물과 슬라이드 번호를 정확히 기록하고, 파일을 직접 대조한 경우 카탈로그에 `audit_keys`로 키를 연결합니다. 영상은 인접 표본만 같은 컷으로 처리합니다. 광고 이미지나 다른 품번처럼 근거가 있는 제외는 `decisions.json`에 후보 키별로 `{"status":"rejected","reason":"영상 9:28 화면에 다른 품번 표기"}` 형식으로 기록합니다. 화면 제품명이나 사용자 제공 컷은 `scope.json`의 `evidence`에 후보 키와 `source`, `seconds`(사진은 `null`), `slot`(사진 슬라이드 번호)을 넣어 점수 없이 검사할 수 있습니다.
+
+미처리 후보, 누락 이미지, 미분석 영상, 확보하지 못한 게시물 또는 상위 컷만 남은 과거 로그가 있으면 검사가 1을 반환합니다. 접근 제한은 개별 항목으로 남기며 자료가 확보된 부분은 별도로 제공할 수 있습니다. 예전 체크포인트에서 누락된 전체 점수를 복원하려면 해당 영상을 다시 분석해야 합니다.
+
 ## 다른 환경으로 작업 이어가기
 
 | Git으로 관리 | 작업 중인 환경 사이에서 직접 복사 |

@@ -111,7 +111,19 @@ def save_json(path, data):
 
 
 def scan(matcher, path, interval, minimum, per_video, requested=(), review=False):
-    matches = list(matcher.matches(sampled_frames(path, interval)))
+    sampled = 0
+
+    def frames_with_count():
+        nonlocal sampled
+        for frame in sampled_frames(path, interval):
+            sampled += 1
+            yield frame
+
+    matches = list(matcher.matches(frames_with_count()))
+    scores = {}
+    for hit in matches:
+        scores[hit.time] = max(hit.score, scores.get(hit.time, hit.score))
+    evidence = {"frames": sampled, "frame_scores": sorted(scores.items()), "interval": interval, "path": str(path.resolve())}
     selected = []
     distance = max(5, 2 * interval)
     best = max((match.score for match in matches), default=None)
@@ -133,7 +145,7 @@ def scan(matcher, path, interval, minimum, per_video, requested=(), review=False
             break
 
     if review:
-        return selected, best, visible, requested_times
+        return selected, best, visible, requested_times, evidence
 
     refined = []
     for hit in selected:
@@ -141,7 +153,7 @@ def scan(matcher, path, interval, minimum, per_video, requested=(), review=False
         frames = sampled_frames(path, 0.25, max(0, hit.time - span), hit.time + span)
         nearby = [candidate for candidate in matcher.matches(frames) if candidate.score >= minimum]
         refined.append(max([hit, *nearby], key=lambda item: item.score + 0.025 * item.sharpness))
-    return refined, best, visible, set()
+    return refined, best, visible, set(), evidence
 
 
 def save_review_previews(source, folder, identifier, hits, requested, interval):
@@ -262,12 +274,12 @@ def main():
 
     def analyze(identifier):
         source = local.get(identifier) or download_video(identifier, args.cache)
-        hits, best, visible, requested = scan(
+        hits, best, visible, requested, evidence = scan(
             matcher, source, args.interval, args.min_score,
             args.review_cap if args.review else args.per_video, review_times.get(identifier, ()), args.review,
         )
         row = {"video_id": identifier, "upper_body_frames": visible, "best_score": best,
-               "candidates": [asdict(hit) for hit in hits]}
+               "candidates": [asdict(hit) for hit in hits], "audit": evidence}
         if args.review:
             row["previews"] = save_review_previews(source, folder, identifier, hits, requested, args.interval)
         return row
@@ -292,13 +304,28 @@ def main():
                     break
             save_json(checkpoint, state)
 
+    audit_folder = folder / "review-audit"
+    audit_folder.mkdir(exist_ok=True)
+    save_json(audit_folder / "scope.json", {"youtube": {identifier: {"url": video_url(identifier)} for identifier in ids}})
+    audit_rows = {}
+    for identifier in ids:
+        row = state["scanned"].get(identifier)
+        if row:
+            audit_rows[identifier] = row.get("audit", {
+                "frames": row["upper_body_frames"], "interval": args.interval,
+                "picks": [[hit["time"], hit["score"]] for hit in row["candidates"]],
+            })
+        elif identifier in state["errors"]:
+            audit_rows[identifier] = {"error": state["errors"][identifier]}
+    save_json(audit_folder / "vision.json", audit_rows)
+
     candidates = []
     for identifier in ids:
         if identifier in state["errors"]:
             errors.append({"source": video_url(identifier), "error": state["errors"][identifier]})
         if identifier in state["scanned"]:
             row = state["scanned"][identifier]
-            report["scanned"].append({key: value for key, value in row.items() if key not in {"candidates", "previews"}})
+            report["scanned"].append({key: value for key, value in row.items() if key not in {"candidates", "previews", "audit"}})
             if args.review:
                 report["matches"].extend(row["previews"])
                 continue
