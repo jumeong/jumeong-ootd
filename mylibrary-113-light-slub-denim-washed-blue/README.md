@@ -1,0 +1,22 @@
+# 113 Light Slub Denim · Washed Blue
+
+[![사진 0090-1](0090-1.png)](0090-1.png)
+
+[![사진 0093-6](0093-6.png)](0093-6.png)
+
+[![사진 0095-7](0095-7.png)](0095-7.png)
+
+[![사진 0096-4](0096-4.png)](0096-4.png)
+
+[![사진 0097](0097.png)](0097.png)
+
+[![사진 0098-1](0098-1.png)](0098-1.png)
+
+## 출처
+
+1. 0090-1.png · [@mylibrary_ · 00:06.673](https://www.youtube.com/watch?v=89jfSarHDXU&t=6s)
+2. 0093-6.png · [@mylibrary_ · 07:25.820](https://www.youtube.com/watch?v=wuf2jOTCzz4&t=445s)
+3. 0095-7.png · [@mylibrary_ · 20:30.062](https://www.youtube.com/watch?v=fSijLivRQ9w&t=1230s)
+4. 0096-4.png · [@mylibrary_ · 12:06.809](https://www.youtube.com/watch?v=ICmchwOYIVU&t=726s)
+5. 0097.png · [@mylibrary_ · 17:41.894](https://www.youtube.com/watch?v=iALfMqeyhc8&t=1061s)
+6. 0098-1.png · [@mylibrary_ · 05:33.083](https://www.youtube.com/watch?v=ICmchwOYIVU&t=333s)
