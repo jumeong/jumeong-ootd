@@ -12,6 +12,8 @@
 
 [![사진 0098-1](0098-1.png)](0098-1.png)
 
+[![사진 0099](0099.png)](0099.png)
+
 ## 출처
 
 1. 0090-1.png · [@mylibrary_ · 00:06.673](https://www.youtube.com/watch?v=89jfSarHDXU&t=6s)
@@ -20,3 +22,4 @@
 4. 0096-4.png · [@mylibrary_ · 12:06.809](https://www.youtube.com/watch?v=ICmchwOYIVU&t=726s)
 5. 0097.png · [@mylibrary_ · 17:41.894](https://www.youtube.com/watch?v=iALfMqeyhc8&t=1061s)
 6. 0098-1.png · [@mylibrary_ · 05:33.083](https://www.youtube.com/watch?v=ICmchwOYIVU&t=333s)
+7. 0099.png · [@mylibrary_seoul · 10:12.153](https://www.youtube.com/watch?v=mkbDw6_Y9kg&t=612s) · 유노의 135 Moss Charcoal 반팔 착장. 바지 품번과 색상 미확인.
