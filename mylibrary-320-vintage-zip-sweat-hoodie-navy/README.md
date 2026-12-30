@@ -16,6 +16,8 @@
 
 [![사진 33-01](33-01.jpg)](33-01.jpg)
 
+[![사진 0035](0035.jpg)](0035.jpg)
+
 ## 출처
 
 1. 0024.png · [@mylibrary_seoul · 8:45](https://www.youtube.com/watch?v=rPKZmTM3B8k&t=525s)
@@ -26,3 +28,4 @@
 6. 13-03.jpg · [@mylibrary_ · 8:03](https://www.youtube.com/watch?v=G4hIEgDKgMw&t=483s)
 7. 18-02.jpg · [@mylibrary_seoul · 11:21](https://www.youtube.com/watch?v=EmmRFmK5wSI&t=681s)
 8. 33-01.jpg · [@mylibrary_ · 11:38 · 화면에 색상 표기 없음](https://www.youtube.com/watch?v=NR-h1_cTC4o&t=698s)
+9. 0035.jpg · 사용자 보관 Instagram 스토리 (2-4 release) · 화면에 Vintage Zip Sweat Hoodie - Navy 표기
