@@ -40,6 +40,12 @@
 
 [![사진 0391](0391.png)](0391.png)
 
+[![사진 100](0100.png)](0100.png)
+
+[![사진 101](0101.png)](0101.png)
+
+[![사진 102](0102.png)](0102.png)
+
 ## 출처
 
 1. 0006.png · [@mylibrary_ · 18:48.002](https://www.youtube.com/watch?v=qaTCyUZiL1Y&t=1128s)
@@ -62,3 +68,6 @@
 18. 0008.png · [@mylibrary_seoul · 13:48.036](https://www.youtube.com/watch?v=bMcdIpYwOdA&t=828s) · 바지 색상 미표기
 19. 0322.png · 사용자 제공 · 인스타그램 게시물과 바지 색상 미확인
 20. 0391.png · [@mylibrary_seoul · 13:30.143](https://www.youtube.com/watch?v=ywykO_zYYr4&t=810s) · 7S Tan Beige
+21. 0100.png · [마이라이브러리 · 01:24.710](https://www.youtube.com/watch?v=5-zdFYZ62tk&t=84s) · 104 10s Tan Beige 추정 · [10:43 브랜드 답글](https://www.youtube.com/watch?v=5-zdFYZ62tk&lc=UgxhnF200DOmyqBSKLt4AaABAg.AU5rK9-etUvAU71_Ms9dnF) · [16:35 제품 표기](https://www.youtube.com/watch?v=5-zdFYZ62tk&t=995s)
+22. 0101.png · [마이라이브러리 공식 상품 사진 · Prune 니트 3번](https://mylibrary.kr/product/125-silky-round-neck-knit-prune/376/) · Tan Beige 사용자 분류 · 바지 원단 버전 미확인 · [공식 갤러리 세 번째 사진](https://mylibrary.kr/web/product/extra/big/202604/d4ff7239c3f1a1f6a059f74cca510d6d.png)
+23. 0102.png · [마이라이브러리 · 14:00.214](https://www.youtube.com/watch?v=FWjpUKrNnns&t=840s) · 104 10s Tan Beige 추정 · [같은 유노 착장의 17:10 제품 표기](https://www.youtube.com/watch?v=FWjpUKrNnns&t=1030s)
