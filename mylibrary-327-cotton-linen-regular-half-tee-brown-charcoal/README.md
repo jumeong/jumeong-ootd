@@ -16,6 +16,8 @@
 
 [![사진 0032](0032.png)](0032.png)
 
+[![연말 결산 사진 13](year-end-0013.png)](year-end-0013.png)
+
 ## 출처
 
 1. 0005.png · [@mylibrary_seoul · 05:35.418](https://www.youtube.com/watch?v=FcJVTPnOcaQ&t=335s)
@@ -27,3 +29,4 @@
 7. 0031.png · [@mylibrary_seoul · 10:41.307](https://www.youtube.com/watch?v=Wwj8c9veLeE&t=641s)
 8. 0032.png · [@mylibrary_seoul · 06:46.114](https://www.youtube.com/watch?v=a3BR_sYsSWg&t=406s) · [공식 답글](https://www.youtube.com/watch?v=a3BR_sYsSWg&lc=Ugz9us1mXgSbssNnJL94AaABAg.AckDyCndzVNAcmJXKPTo1N)
 9. 검수 #21 바지 · [@mylibrary_ · 04:12.002](https://www.youtube.com/watch?v=BXUN2Fdjqhw&t=252s) · [104 Garment Dyed Pants (10s) · Brown](https://mylibrary.kr/product/104-garment-dyed-pants-10s-brown/355/category/25/display/1/)
+10. year-end-0013.png · [@mylibrary_seoul · 2026 연말 결산 · 04:35.984](https://www.youtube.com/watch?v=hh_9BmoAndw&t=276s) · 옷걸이에 걸린 327 Brown Charcoal 티셔츠 소개 컷 · [4:19 제품명 언급](https://www.youtube.com/watch?v=hh_9BmoAndw&t=259s) · [5:09 착용 장면](https://www.youtube.com/watch?v=hh_9BmoAndw&t=309s)
