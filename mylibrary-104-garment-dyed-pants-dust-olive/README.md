@@ -26,6 +26,8 @@
 
 ![](0068.png)
 
+![](year-end-0003.png)
+
 ## 출처
 
 1. 0005.png · [@mylibrary_seoul · 14:28.034](https://www.youtube.com/watch?v=rPKZmTM3B8k&t=868s) · 10s Dust Olive · [출시 소개](https://www.youtube.com/watch?v=rPKZmTM3B8k&t=800s)
@@ -41,3 +43,4 @@
 11. 0066.png · [마이라이브러리 · 13:54.792](https://www.youtube.com/watch?v=1BmzIL_jLX8&t=834s) · 104 10s Dust Olive 추정 · [18:24 같은 착용자의 바지와 신발](https://www.youtube.com/watch?v=1BmzIL_jLX8&t=1104s) 대조 · [18:20 질문에 대한 채널 답글](https://www.youtube.com/watch?v=1BmzIL_jLX8&lc=UgyEBPh8bv5_F11cT0F4AaABAg.ATREZBfzpMjATSCAHtIJrZ)
 12. 0067.png · [마이라이브러리 · 02:17.888](https://www.youtube.com/watch?v=FcJVTPnOcaQ&t=137s) · Dust Olive 추정 · [2:56 재킷을 걸친 같은 블루 반팔 착장과 색상 표기](https://www.youtube.com/watch?v=FcJVTPnOcaQ&t=176s) · 원단 버전 미확인
 13. 0068.png · [마이라이브러리 · 06:50.869](https://www.youtube.com/watch?v=K69WPd3dkXQ&t=410s) · 104 10s Dust Olive · [6:53 질문에 대한 채널의 바지 상품 링크](https://www.youtube.com/watch?v=K69WPd3dkXQ&lc=UgzMU2I97-Od3KVJia14AaABAg.AUCHJCVAZIhAUWfQoSqsm3)
+14. year-end-0003.png · [@mylibrary_seoul · 2026 연말 결산 · 00:29.988](https://www.youtube.com/watch?v=hh_9BmoAndw&t=30s) · 104 Garment Dyed Pants 7s Dust Olive · [2:04 같은 착장의 색상 언급과 이어지는 7s 원단 설명](https://www.youtube.com/watch?v=hh_9BmoAndw&t=124s)
