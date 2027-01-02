@@ -34,6 +34,12 @@
 
 [![사진 116](0116.png)](0116.png)
 
+[![연말 결산 사진 3](year-end-0003.png)](year-end-0003.png)
+
+[![연말 결산 사진 6](year-end-0006.png)](year-end-0006.png)
+
+[![연말 결산 사진 13](year-end-0013.png)](year-end-0013.png)
+
 ## 출처
 
 1. 13-1.png · [@mylibrary_ · 0:06.715](https://www.youtube.com/watch?v=7ExOX_4hrF0&t=6s)
@@ -53,3 +59,6 @@
 15. 0110.png · [@mylibrary_ · 0:43.630](https://www.youtube.com/watch?v=wcg-5CiNdec&t=43s)
 16. 110-2.png · [@mylibrary_ · 0:44.211](https://www.youtube.com/watch?v=wcg-5CiNdec&t=44s)
 17. 0116.png · [@so.you_0 · 2026-11-16 · 5/15](https://www.instagram.com/p/Dfy_2czlGx6/?img_index=5)
+18. year-end-0003.png · [@mylibrary_seoul · 2026 연말 결산 · 00:29.988](https://www.youtube.com/watch?v=hh_9BmoAndw&t=30s) · Ink Black 추정. 골지 칼라와 금속 지퍼를 [14:42 제품 표기](https://www.youtube.com/watch?v=hh_9BmoAndw&t=882s)와 대조. 바지는 104 Dust Olive 7s.
+19. year-end-0006.png · [@mylibrary_seoul · 2026 연말 결산 · 02:26.480](https://www.youtube.com/watch?v=hh_9BmoAndw&t=146s) · 같은 검정 집업 착장. 바지는 104 Washed Black 7s.
+20. year-end-0013.png · [@mylibrary_seoul · 2026 연말 결산 · 04:35.984](https://www.youtube.com/watch?v=hh_9BmoAndw&t=276s) · 민영 착장. 검정 집업의 칼라와 지퍼를 [14:42 제품 표기](https://www.youtube.com/watch?v=hh_9BmoAndw&t=882s)와 대조해 Ink Black으로 추정.
